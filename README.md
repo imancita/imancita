@@ -13,8 +13,8 @@
 
 ⚙️ **Workflow:** Git · GitHub · VS Code
 
-### `> now_loading`
-Python · Java · Scrum & Agile
+### `> now_learning`
+Python ·  Agile Methodologies (Scrum) . Responsive Design & Accessibility
 
 ### `> i_speak`
 French (native) · Arabic (native) · English (C1) · Spanish (A2)
