@@ -13,6 +13,8 @@
 
 ⚙️ **Workflow:** Git · GitHub · VS Code
 
+🖥️ **Systems:** Linux · VirtualBox (Virtual Machines)
+
 ### `> now_learning`
 Python ·  Agile Methodologies (Scrum) . Responsive Design & Accessibility
 
