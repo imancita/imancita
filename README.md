@@ -1,24 +1,23 @@
-# IMAN EL AMRANI
+<div align="center">
 
-**Web Application Development Student (DAW) · Spain**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&color=B28DFF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Iman+El+Amrani;Web+Development+Student+(DAW);Always+learning+something+new" alt="Hi, I'm Iman El Amrani, web development student (DAW)" />
 
-## 👋 About Me
+</div>
 
-I am a first-year student of Web Application Development (DAW) with an interest in building clean, responsive and user-friendly web applications. I am continuously developing my technical skills and I am open to learning and collaboration.
+---
 
-### 🛠️ Technologies & Tools
-- HTML5 & CSS3
-- JavaScript
-- Bootstrap
-- Git & GitHub , Visual Studio Code
-- MySQL
+### `> toolbox`
+🎨 **Front end:** HTML5 · CSS3 · JavaScript · Bootstrap
 
-### 🌍 Languages
-- French – Native
-- Arabic – Native
-- English – C1
-- Spanish – B2
+🗄️ **Data:** MySQL
 
-### 📫 Contact
-- LinkedIn: https://www.linkedin.com/in/iman-el-amrani1/
-- Email: iman2007elamrani@email.com
+⚙️ **Workflow:** Git · GitHub · VS Code
+
+### `> now_loading`
+Python · Java · Scrum & Agile
+
+### `> i_speak`
+French (native) · Arabic (native) · English (C1) · Spanish (A2)
+
+### `> say_hello`
+[LinkedIn]((https://www.linkedin.com/in/iman-el-amrani1/)) · [Email](iman2007elamrani@email.com)
