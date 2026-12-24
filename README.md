@@ -19,7 +19,7 @@
 Python ·  Agile Methodologies (Scrum) . Responsive Design & Accessibility
 
 ### `> i_speak`
-French (native) · Arabic (native) · English (C1) · Spanish (A2)
+French (native) · Arabic (native) · English (C1) · Spanish (B2)
 
 ### `> say_hello`
 [LinkedIn](https://www.linkedin.com/in/iman-el-amrani1/) · [Email](iman2007elamrani@email.com)
