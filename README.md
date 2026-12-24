@@ -20,4 +20,4 @@ Python · Java · Scrum & Agile
 French (native) · Arabic (native) · English (C1) · Spanish (A2)
 
 ### `> say_hello`
-[LinkedIn]((https://www.linkedin.com/in/iman-el-amrani1/)) · [Email](iman2007elamrani@email.com)
+[LinkedIn](https://www.linkedin.com/in/iman-el-amrani1/) · [Email](iman2007elamrani@email.com)
