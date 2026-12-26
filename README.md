@@ -17,7 +17,7 @@
 - Responsive web design
 
 ## Languages
-Arabic (native), French (native), English (C1), Spanish (A2)
+French (native) , Arabic (native), English (C1), Spanish (A2)
 
 ## say_hello
 [LinkedIn](https://www.linkedin.com/in/iman-el-amrani1/) · [Email](mailto:iman2007elamrani@gmail.com)
